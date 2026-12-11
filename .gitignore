@@ -1,0 +1,21 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependency and build directories
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local artifacts
+*.log
+*.tmp
